@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Required so phones display the page at its real width instead of zoomed out -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Alias — Links &amp; Card</title>
+  <meta name="description" content="Personal link hub and mobile business card. Replace with your own short description.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Accessibility: lets keyboard users jump past the top bar straight to the content -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Shared site header: copy any nav changes across all three HTML files -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-brand" href="index.html">Your Alias</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html" aria-current="page">Home</a>
+        <a class="nav-link" href="portfolio.html">Portfolio</a>
+        <a class="nav-link" href="process.html">Process</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container container--narrow">
+      <!-- "Fan Business Card" main section -->
+      <section class="profile-card" aria-labelledby="profile-name">
+        <!--
+          Optional avatar placeholder.
+          To use a real image later, replace this <div> with:
+          <img class="avatar-placeholder" src="assets/avatar.jpg" alt="Short description of your avatar or photo" width="96" height="96">
+          Remember to strip EXIF/GPS metadata before publishing real photos!
+        -->
+        <div class="avatar-placeholder" aria-hidden="true">AVATAR</div>
+
+        <h1 id="profile-name">Your Alias</h1>
+        <p class="handle">@your-handle</p>
+        <p class="bio">
+          One-sentence bio placeholder — e.g., fan photographer, hobbyist creator, and con-goer sharing recent work here.
+        </p>
+
+        <!-- Primary social & external links (all placeholder URLs — replace before sharing!) -->
+        <p class="subheading-label" id="social-links-heading">Find Me Online</p>
+        <ul class="link-list" aria-labelledby="social-links-heading">
+          <li>
+            <a class="btn" href="https://example.com/social" rel="noopener noreferrer">
+              Social Profile (Placeholder)
+            </a>
+          </li>
+          <li>
+            <a class="btn" href="https://example.com/gallery" rel="noopener noreferrer">
+              Photo Gallery (Placeholder)
+            </a>
+          </li>
+          <li>
+            <a class="btn" href="https://example.com/video" rel="noopener noreferrer">
+              Video Channel (Placeholder)
+            </a>
+          </li>
+          <li>
+            <a class="btn" href="https://example.com/music" rel="noopener noreferrer">
+              Music / Audio (Placeholder)
+            </a>
+          </li>
+          <li>
+            <a class="btn btn--secondary" href="https://example.com/contact" rel="noopener noreferrer">
+              Contact Form / Email Alias (Placeholder)
+            </a>
+          </li>
+        </ul>
+
+        <hr class="section-divider">
+
+        <!-- Direct tap-friendly buttons to the other pages on this site -->
+        <p class="subheading-label" id="site-pages-heading">Explore This Site</p>
+        <ul class="link-list" aria-labelledby="site-pages-heading">
+          <li>
+            <a class="btn btn--secondary" href="portfolio.html">View Portfolio</a>
+          </li>
+          <li>
+            <a class="btn btn--secondary" href="process.html">How I Built This (AI Process)</a>
+          </li>
+        </ul>
+
+        <!-- Friendly reminder for QR code / business card visitors -->
+        <div class="note-box" role="note">
+          <p>
+            <strong>Mobile note:</strong> This site is designed for phones first — ideal for quick QR code scans at conventions. It also scales cleanly on tablets and desktops.
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Your Alias. Replace this placeholder footer with your own credit.</p>
+      <p>Plain HTML &amp; CSS &middot; Hosted on Cloudflare Pages</p>
+    </div>
+  </footer>
+</body>
+</html>

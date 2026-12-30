@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Process &amp; AI Workflow — Your Alias</title>
+  <meta name="description" content="How this static site was designed, built with AI assistance, reviewed, and checked for mobile accessibility.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-brand" href="index.html">Your Alias</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="portfolio.html">Portfolio</a>
+        <a class="nav-link" href="process.html" aria-current="page">Process</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <header class="page-intro">
+        <h1>How I Built This</h1>
+        <p>
+          A transparent log showing how I scoped, directed, reviewed, and tested this static site using AI tools. Replace the boilerplate entries below with your own notes as you customize the site.
+        </p>
+      </header>
+
+      <!-- (a) What I decided vs. what AI drafted -->
+      <section class="content-section" aria-labelledby="decisions-heading">
+        <div class="section-header">
+          <h2 id="decisions-heading">What I Decided vs. What AI Drafted</h2>
+        </div>
+
+        <div class="two-col-grid">
+          <div class="panel">
+            <h3>What I Decided</h3>
+            <ul class="clean-list">
+              <li>Site goal: mobile-first QR code card for anime conventions.</li>
+              <li>Tech stack: plain HTML &amp; CSS only (no frameworks, no build step).</li>
+              <li>Hosting: Cloudflare Pages for fast static delivery.</li>
+              <li>Content priorities: photography first, optional music/video later.</li>
+              <li>Privacy rules: alias-only branding and stripped image metadata.</li>
+              <li>[Add your own design/content decision here.]</li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <h3>What AI Drafted</h3>
+            <ul class="clean-list">
+              <li>Initial folder layout and semantic HTML boilerplate.</li>
+              <li>Mobile-first CSS variables, Flexbox/Grid rules, and tap sizing.</li>
+              <li>Starter comments explaining how to edit safely.</li>
+              <li>Draft accessibility checklist and README privacy template.</li>
+              <li>[Note what else AI generated or suggested here.]</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- (b) Prompts & iterations log -->
+      <section class="content-section" aria-labelledby="prompts-heading">
+        <div class="section-header">
+          <h2 id="prompts-heading">Prompts &amp; Iterations Log</h2>
+        </div>
+
+        <ol class="log-list">
+          <li class="panel">
+            <p class="card__meta">Iteration 1 &middot; Date Placeholder</p>
+            <h3>Initial Scaffold</h3>
+            <p><strong>Goal:</strong> Build a minimal 3-page static site with shared CSS, no JavaScript, and placeholder content.</p>
+            <p><strong>What changed:</strong> [Summarize the prompt you gave and what you kept, cut, or reworded.]</p>
+          </li>
+
+          <li class="panel">
+            <p class="card__meta">Iteration 2 &middot; Date Placeholder</p>
+            <h3>Visual &amp; Content Customization</h3>
+            <p><strong>Goal:</strong> [e.g., Swap in custom colors, real bio, and photography captions.]</p>
+            <p><strong>What changed:</strong> [Summarize follow-up prompts and manual edits you made.]</p>
+          </li>
+
+          <li class="panel">
+            <p class="card__meta">Iteration 3 &middot; Date Placeholder</p>
+            <h3>Mobile Polish &amp; Deployment</h3>
+            <p><strong>Goal:</strong> [e.g., Fix spacing on narrow screens and test live Cloudflare Pages URL.]</p>
+            <p><strong>What changed:</strong> [Summarize final tweaks.]</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- (c) Bugs / mistakes I caught -->
+      <section class="content-section" aria-labelledby="bugs-heading">
+        <div class="section-header">
+          <h2 id="bugs-heading">Bugs &amp; Mistakes I Caught</h2>
+        </div>
+
+        <ul class="log-list">
+          <li class="panel">
+            <p class="card__meta">Issue 1 &middot; Placeholder</p>
+            <h3>[Short title of bug or mistake]</h3>
+            <p><strong>What went wrong:</strong> [Describe the layout, link, copy, or privacy issue you noticed.]</p>
+            <p><strong>How I fixed it:</strong> [Describe the correction you made and how you verified it.]</p>
+          </li>
+
+          <li class="panel">
+            <p class="card__meta">Issue 2 &middot; Placeholder</p>
+            <h3>[Short title of bug or mistake]</h3>
+            <p><strong>What went wrong:</strong> [Describe the issue.]</p>
+            <p><strong>How I fixed it:</strong> [Describe the fix.]</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- (d) Accessibility & mobile checks -->
+      <section class="content-section" aria-labelledby="checks-heading">
+        <div class="section-header">
+          <h2 id="checks-heading">Accessibility &amp; Mobile Checks</h2>
+        </div>
+
+        <p>Update each line with your verification status (<code>[ ]</code> to do, <code>[x]</code> done) after testing on a real phone and browser.</p>
+
+        <ul class="checklist">
+          <li>[ ] Tested on a narrow phone width (320px–390px) with zero horizontal scrolling.</li>
+          <li>[ ] Confirmed all navigation links and buttons are at least 44px tall and easy to tap.</li>
+          <li>[ ] Checked text/background contrast and readability at default phone zoom.</li>
+          <li>[ ] Verified keyboard tab order, skip link, and visible focus outlines.</li>
+          <li>[ ] Replaced every placeholder <code>alt</code> attribute with a concise, meaningful description.</li>
+          <li>[ ] Verified one <code>&lt;h1&gt;</code> per page and logical heading order (<code>h1</code> &rarr; <code>h2</code> &rarr; <code>h3</code>).</li>
+          <li>[ ] Stripped EXIF/GPS metadata from all photos in <code>assets/</code>.</li>
+          <li>[ ] Confirmed the core layout and all links work with JavaScript disabled.</li>
+          <li>[ ] Scanned the live QR code on a phone using cellular data to confirm fast load time.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><a href="index.html">Back to Home</a> &middot; <a href="portfolio.html">View Portfolio</a></p>
+      <p>&copy; 2026 Your Alias</p>
+    </div>
+  </footer>
+</body>
+</html>

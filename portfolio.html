@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<!--
+  PRIVACY REMINDER BEFORE PUBLISHING REAL PHOTOS:
+  Always strip EXIF / GPS / camera metadata from your photos before putting them
+  in assets/ and deploying! Photos from phones and cameras often store exact GPS
+  coordinates, timestamps, and device serial numbers.
+
+  Quick ways to strip metadata:
+  - Windows: Right-click image > Properties > Details > "Remove Properties and Personal Information"
+  - macOS: Use ImageOptim (free app) or Preview export without location data
+  - CLI: exiftool -all= your-photo.jpg
+  - Online/Editor: Export via "Save for Web" or a local resizing tool that drops metadata
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Your Alias</title>
+  <meta name="description" content="Sample portfolio layout for photography, plus optional music and video placeholders.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-brand" href="index.html">Your Alias</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="portfolio.html" aria-current="page">Portfolio</a>
+        <a class="nav-link" href="process.html">Process</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <header class="page-intro">
+        <h1>Portfolio</h1>
+        <p>
+          Placeholder showcase for photography first, with optional sections for music and video below. Replace the sample paths in <code>assets/</code> and edit the descriptions to match your work.
+        </p>
+      </header>
+
+      <!-- ====================================================
+           PRIMARY SECTION: PHOTOGRAPHY
+           Duplicate any <article class="card"> block to add more photos.
+           ==================================================== -->
+      <section class="content-section" aria-labelledby="photography-heading">
+        <div class="section-header">
+          <h2 id="photography-heading">Photography</h2>
+          <span class="badge">Primary</span>
+        </div>
+
+        <div class="card-grid card-grid--three">
+          <article class="card">
+            <div class="media-frame">
+              <!-- Replace with your resized, EXIF-stripped image file -->
+              <img
+                src="assets/sample-photo.jpg"
+                alt="Placeholder: describe subject, setting, lighting, and mood of photo 1"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="card__body">
+              <p class="card__meta">Category Placeholder &middot; 2026</p>
+              <h3>Sample Photo Title 1</h3>
+              <p>Short 1-sentence caption placeholder describing the shot or event.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="media-frame">
+              <img
+                src="assets/sample-photo-2.jpg"
+                alt="Placeholder: describe subject, setting, lighting, and mood of photo 2"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="card__body">
+              <p class="card__meta">Category Placeholder &middot; 2026</p>
+              <h3>Sample Photo Title 2</h3>
+              <p>Short 1-sentence caption placeholder describing the shot or event.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="media-frame">
+              <img
+                src="assets/sample-photo-3.jpg"
+                alt="Placeholder: describe subject, setting, lighting, and mood of photo 3"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="card__body">
+              <p class="card__meta">Category Placeholder &middot; 2026</p>
+              <h3>Sample Photo Title 3</h3>
+              <p>Short 1-sentence caption placeholder describing the shot or event.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ====================================================
+           OPTIONAL SECTION: MUSIC
+           Delete this entire <section> if you don't plan to share audio.
+           ==================================================== -->
+      <section class="content-section" aria-labelledby="music-heading">
+        <div class="section-header">
+          <h2 id="music-heading">Music</h2>
+          <span class="badge badge--optional">Optional Placeholder</span>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <div class="media-frame">
+              <img
+                src="assets/sample-track-cover.jpg"
+                alt="Placeholder: album or cover art description for sample track 1"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="card__body">
+              <p class="card__meta">Audio / Track &middot; Placeholder Length (0:00)</p>
+              <h3>Sample Track Title</h3>
+              <p>Optional placeholder for a demo, remix, or cover. Link to an external player instead of hosting large audio files here.</p>
+              <div class="card__actions">
+                <a class="btn btn--secondary" href="https://example.com/music/track-1" rel="noopener noreferrer">
+                  Listen (Placeholder Link)
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ====================================================
+           OPTIONAL SECTION: VIDEO
+           Delete this entire <section> if you don't plan to share video.
+           ==================================================== -->
+      <section class="content-section" aria-labelledby="video-heading">
+        <div class="section-header">
+          <h2 id="video-heading">Video</h2>
+          <span class="badge badge--optional">Optional Placeholder</span>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <div class="media-frame media-frame--video">
+              <img
+                src="assets/sample-video-thumb.jpg"
+                alt="Placeholder: thumbnail description for sample video 1"
+                width="1280"
+                height="720"
+                loading="lazy"
+              >
+            </div>
+            <div class="card__body">
+              <p class="card__meta">Video / Reel &middot; Placeholder Year</p>
+              <h3>Sample Video Title</h3>
+              <p>Optional placeholder for a recap, edit, or highlight reel. Using a thumbnail link keeps the page fast on mobile data.</p>
+              <div class="card__actions">
+                <a class="btn btn--secondary" href="https://example.com/video/clip-1" rel="noopener noreferrer">
+                  Watch (Placeholder Link)
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><a href="index.html">Back to Home</a> &middot; <a href="process.html">How I Built This</a></p>
+      <p>&copy; 2026 Your Alias</p>
+    </div>
+  </footer>
+</body>
+</html>
